@@ -5,7 +5,9 @@ Alumne: Francesc Albuera Reverte
 Entrego tres fitxers:
 
 francesc_albuera_prac1.pdf : informe on s'explica la pràctica
+
 francesc_albuera_prac1.ipynb : notebook de jupyter que conté el codi que genera el dataset
+
 Prac1TCVD_falbuera.csv : dataset generat pel codi anterior
 
 
